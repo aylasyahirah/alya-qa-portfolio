@@ -76,7 +76,7 @@ The following testing techniques will be applied:
 | Testing Tool | 	Microsoft Edge Developer Tools (when required) |
 | Documentation | GitHub Markdown |
 
-**Note:** The exact macOS version and Google Chrome version will be recorded during test execution.
+**Note:** The exact macOS version and Microsoft Edge version will be recorded during test execution.
 
 ## 6. Entry Criteria
 
