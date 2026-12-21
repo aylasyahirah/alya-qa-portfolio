@@ -78,7 +78,18 @@ The following testing techniques will be applied:
 
 **Note:** The exact macOS version and Microsoft Edge version will be recorded during test execution.
 
-## 6. Entry Criteria
+## 6. Test Data
+
+| Field | Valid Test Data | Invalid Test Data |
+|---|---|---|
+| First Name | Abu | Empty |
+| Last Name | Bakar | Empty |
+| Email | abu@example.com | abuexample.com |
+| Mobile Number | 1234567890 | 12345 |
+| Gender | Male | No selection |
+| Current Address | Kuala Lumpur | Empty |
+
+## 7. Entry Criteria
 
 Testing can begin when:
 
@@ -87,7 +98,7 @@ Testing can begin when:
 - The test scope has been defined.
 - Test scenarios have been prepared.
 
-## 7. Exit Criteria
+## 8. Exit Criteria
 
 Testing can be considered complete when:
 
@@ -97,7 +108,7 @@ Testing can be considered complete when:
 - Test execution results have been summarised.
 - Outstanding issues have been documented.
 
-## 8. Risks and Limitations
+## 9. Risks and Limitations
 
 Potential risks include:
 
@@ -106,7 +117,7 @@ Potential risks include:
 - Third-party browser or network issues may affect testing.
 - Some backend behaviours cannot be verified because backend access is unavailable.
 
-## 9. Test Deliverables
+## 10. Test Deliverables
 
 The following documents will be maintained:
 
@@ -116,7 +127,18 @@ The following documents will be maintained:
 4. Test Execution Results
 5. Test Summary Report
 
-## 10. Project Status
+## 11. Defect Management Process
+
+1. Identify unexpected application behaviour during testing.
+2. Reproduce the issue to confirm its consistency.
+3. Document the defect with a clear title and reproduction steps.
+4. Record the expected and actual results.
+5. Assign appropriate severity and priority.
+6. Report the defect for investigation and resolution.
+7. Retest the application after the defect has been fixed.
+8. Perform regression testing where necessary.
+
+## 12. Project Status
 
 **Status:** Planned
 
