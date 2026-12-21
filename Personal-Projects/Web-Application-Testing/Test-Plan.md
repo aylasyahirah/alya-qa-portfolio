@@ -40,6 +40,8 @@ The following functionalities will be tested:
 | 9 | Picture Upload | File upload |
 | 10 | Current Address | Text input |
 | 11 | Form Submission | Submission and confirmation |
+| 12 | State | Dropdown selection |
+| 13 | City | Dependent dropdown selection |
 
 ### 3.2 Out-of-Scope
 
@@ -88,6 +90,10 @@ The following testing techniques will be applied:
 | Mobile Number | 1234567890 | 12345 |
 | Gender | Male | No selection |
 | Current Address | Kuala Lumpur | Empty |
+| Date of Birth | 15 January 1995 | Invalid date |
+| Subjects | Mathematics | Invalid input |
+| Hobbies | Reading | No selection |
+| Picture Upload | Valid JPG image | Unsupported file type |
 
 ## 7. Entry Criteria
 
@@ -140,7 +146,7 @@ The following documents will be maintained:
 
 ## 12. Project Status
 
-**Status:** Planned
+**Status:** Test Preparation Completed
 
 **Testing Approach:** Manual Functional Testing
 
